@@ -1,0 +1,1 @@
+export default function MemoryDetail({ params }: { params: { id: string } }){return <main className='card'><h2 className='text-xl'>Memory {params.id}</h2><p className='text-zinc-300 mt-2'>URL, note, AI summary, key points, tags, timestamp and session context.</p></main>}
