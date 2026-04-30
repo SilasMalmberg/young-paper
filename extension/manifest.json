@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Betworth Session Tracker",
+  "version": "0.1.0",
+  "permissions": ["tabs", "storage", "alarms"],
+  "host_permissions": ["<all_urls>", "https://*/*", "http://*/*"],
+  "background": { "service_worker": "service-worker.js" },
+  "action": { "default_popup": "popup.html" }
+}

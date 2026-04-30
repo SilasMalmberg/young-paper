@@ -1,0 +1,1 @@
+export default function Settings(){return <main className='card space-y-3'><h2 className='text-xl'>Settings</h2><p>Privacy: Betworth only records activity when you start a session.</p><button className='border border-zinc-700 rounded px-3 py-2'>Export Memories</button><button className='border border-red-700 text-red-400 rounded px-3 py-2'>Delete Account</button></main>}

@@ -1,0 +1,1 @@
+export default function Search(){return <main className='card'><h2 className='text-xl mb-3'>Search Memories</h2><input placeholder='Search titles, notes, summaries, tags, URLs' className='w-full bg-zinc-950 border border-zinc-700 rounded p-2'/></main>}
